@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:06.124
+This is Robot Arm Pick and Place. You drive a jointed arm in 3D, and use it to move blocks around.
+
+00:00:07.050 --> 00:00:13.343
+The arm sits at the top, and its controls are underneath. The job is to get each block onto the ring of the same colour.
+
+00:00:14.250 --> 00:00:19.263
+Hold Turn to swing the arm round, then use Height and Reach to bring the claw down over a block.
+
+00:00:20.200 --> 00:00:24.936
+The ring under the claw turns green when a block is in range. Press Close claw to pick it up.
+
+00:00:25.850 --> 00:00:29.135
+Lift it, turn to the matching ring, lower it, and open the claw.
+
+00:00:30.050 --> 00:00:35.234
+You can also switch to Move joints, and drive the base, shoulder, elbow and wrist one at a time.
+
+00:00:36.150 --> 00:00:40.822
+Use Front, Side and Top to check how you're lined up, or drag the picture to look around.
+
+00:00:43.650 --> 00:00:48.173
+It runs in the browser. Open the simulator and try moving all three blocks.
+
